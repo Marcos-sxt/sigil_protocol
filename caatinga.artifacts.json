@@ -1,0 +1,97 @@
+{
+  "project": "zk-dual-eligibility",
+  "networks": {
+    "testnet": {
+      "contracts": {
+        "verifier": {
+          "contractId": "CBB6KI6UEICQEQO46R2IFTB7KQOIUT2GDTCKTQ6CNQQTOI4373BS4VN7",
+          "wasmHash": "7293da97ebc75321b81f8c0ae23eae45348e427dd7035b15984e0ecb3b566554",
+          "deployedAt": "2026-11-23T16:47:25.121Z",
+          "sourcePath": "./contracts/verifier",
+          "wasmPath": "./contracts/verifier/target/wasm32v1-none/release/verifier.wasm",
+          "dependencies": [],
+          "resolvedDeployArgs": {
+            "admin": "GA3PB2FSR6C3PY4LPS442UAA5NVKAWFZJRTVONWVZ66HG55AVAJE2IMJ"
+          },
+          "history": [
+            {
+              "contractId": "CBB6KI6UEICQEQO46R2IFTB7KQOIUT2GDTCKTQ6CNQQTOI4373BS4VN7",
+              "wasmHash": "ade7875e14d9019e5905f86a45e898b8b5626b35793bafb133b9dc63d93e4443",
+              "deployedAt": "2026-11-23T16:41:12.748Z",
+              "supersededAt": "2026-11-23T16:47:25.122Z",
+              "reason": "upgrade",
+              "upgradeType": "in-place",
+              "metadata": {
+                "rustcVersion": "rustc 1.96.1 (31fca3adb 2026-06-26)",
+                "caatingaVersion": "3.14.0",
+                "network": "testnet",
+                "timestamp": "2026-11-23T16:41:12.747Z",
+                "checksum": "ade7875e14d9019e5905f86a45e898b8b5626b35793bafb133b9dc63d93e4443"
+              }
+            }
+          ],
+          "upgradeStrategy": "in-place",
+          "metadata": {
+            "rustcVersion": "rustc 1.96.1 (31fca3adb 2026-06-26)",
+            "caatingaVersion": "3.14.0",
+            "network": "testnet",
+            "timestamp": "2026-11-23T16:47:25.121Z",
+            "checksum": "7293da97ebc75321b81f8c0ae23eae45348e427dd7035b15984e0ecb3b566554"
+          }
+        },
+        "nft_demo": {
+          "contractId": "CD2GNEXT6L3SIII5NRCUBJE224IEOAC5P67CFPUUUINROX6K7IY4GUH7",
+          "wasmHash": "0e83e7cc773f98a5ff22e7a2710cd7cbd29d26fa7b3446a9e2777e87876da48d",
+          "deployedAt": "2026-11-23T16:47:43.137Z",
+          "sourcePath": "./contracts/nft_demo",
+          "wasmPath": "./contracts/nft_demo/target/wasm32v1-none/release/nft_demo.wasm",
+          "dependencies": [],
+          "resolvedDeployArgs": {
+            "admin": "GA3PB2FSR6C3PY4LPS442UAA5NVKAWFZJRTVONWVZ66HG55AVAJE2IMJ",
+            "name": "Caatinga Founders Pass",
+            "symbol": "CFP"
+          },
+          "metadata": {
+            "rustcVersion": "rustc 1.96.1 (31fca3adb 2026-06-26)",
+            "caatingaVersion": "3.14.0",
+            "network": "testnet",
+            "timestamp": "2026-11-23T16:47:43.136Z",
+            "checksum": "0e83e7cc773f98a5ff22e7a2710cd7cbd29d26fa7b3446a9e2777e87876da48d"
+          }
+        },
+        "eligibility_gate": {
+          "contractId": "CBAJN5YOGO77RJ3HWCKWOKPDOIKOLRH2LMMFHOZZZXVVDZKLSWOMDVTU",
+          "wasmHash": "3211cc0bc53e715042fdcd1d0ada1ef5ebfa49ae518cac7357828477db3642b0",
+          "deployedAt": "2026-11-23T16:47:54.066Z",
+          "sourcePath": "./contracts/eligibility_gate",
+          "wasmPath": "./contracts/eligibility_gate/target/wasm32v1-none/release/eligibility_gate.wasm",
+          "dependencies": [
+            "verifier",
+            "nft_demo"
+          ],
+          "resolvedDeployArgs": {
+            "admin": "GA3PB2FSR6C3PY4LPS442UAA5NVKAWFZJRTVONWVZ66HG55AVAJE2IMJ",
+            "verifier": "CBB6KI6UEICQEQO46R2IFTB7KQOIUT2GDTCKTQ6CNQQTOI4373BS4VN7",
+            "nft_contract": "CD2GNEXT6L3SIII5NRCUBJE224IEOAC5P67CFPUUUINROX6K7IY4GUH7"
+          },
+          "metadata": {
+            "rustcVersion": "rustc 1.96.1 (31fca3adb 2026-06-26)",
+            "caatingaVersion": "3.14.0",
+            "network": "testnet",
+            "timestamp": "2026-11-23T16:47:54.065Z",
+            "checksum": "3211cc0bc53e715042fdcd1d0ada1ef5ebfa49ae518cac7357828477db3642b0"
+          }
+        }
+      },
+      "dependencyGraph": {
+        "verifier": [],
+        "nft_demo": [],
+        "eligibility_gate": [
+          "verifier",
+          "nft_demo"
+        ]
+      }
+    }
+  },
+  "version": 2
+}

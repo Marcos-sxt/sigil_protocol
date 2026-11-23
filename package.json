@@ -1,0 +1,33 @@
+{
+  "name": "zk-dual-eligibility",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Original BLS12-381 Groth16 ZK Dual Eligibility (Allowlist AND NFT Ownership) dApp on Stellar Soroban orchestrated with Caatinga",
+  "scripts": {
+    "zk:build": "ctg zk build main --embed-vk",
+    "zk:prove": "ctg zk prove main",
+    "zk:invoke": "ctg zk invoke main --embed-vk --network testnet --source ${CAATINGA_SOURCE:-deployer}",
+    "build": "ctg build",
+    "deploy": "ctg deploy --network testnet --source ${CAATINGA_SOURCE:-deployer}",
+    "upgrade:verifier": "ctg upgrade verifier --network testnet --source ${CAATINGA_SOURCE:-deployer}",
+    "doctor": "ctg doctor --network testnet --source ${CAATINGA_SOURCE:-deployer}",
+    "setup:demo": "node scripts/setup-demo-state.mjs",
+    "demo": "node scripts/demo.mjs",
+    "prove:alice": "node scripts/generate-proof.mjs alice",
+    "prove:bob": "node scripts/generate-proof.mjs bob",
+    "test:rust": "cargo test --manifest-path contracts/verifier/Cargo.toml && cargo test --manifest-path contracts/nft_demo/Cargo.toml && cargo test --manifest-path contracts/eligibility_gate/Cargo.toml",
+    "test:circuit": "node scripts/test-circuit.mjs",
+    "test:onchain": "node scripts/test-onchain.mjs",
+    "test": "npm run test:rust && npm run test:circuit"
+  },
+  "dependencies": {
+    "poseidon-bls12381": "^1.0.2",
+    "poseidon-bls12381-circom": "^1.0.0"
+  },
+  "devDependencies": {
+    "@caatinga/cli": "^3.14.0",
+    "@caatinga/core": "^3.14.0",
+    "@caatinga/zk": "^3.14.0"
+  }
+}

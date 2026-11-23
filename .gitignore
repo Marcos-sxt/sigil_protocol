@@ -1,0 +1,17 @@
+# Node & package managers
+node_modules/
+npm-debug.log*
+
+# Rust / Soroban build outputs
+contracts/**/target/
+
+# Local ZK ceremony / proof / witness / demo secret artifacts
+# Regenerated reproducibly via `ctg zk build`, `setup-demo-state.mjs`, and `ctg zk prove`.
+.artifacts/
+circuits/input.json
+
+# OS / editor noise
+.DS_Store
+*.swp
+.env
+.env.local
