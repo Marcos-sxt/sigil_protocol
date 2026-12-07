@@ -1,7 +1,7 @@
-# ZK Dual Eligibility on Stellar Soroban (Caatinga)
+# Sigil — ZK Dual Eligibility on Stellar Soroban (Caatinga)
 
 > **Zero-Knowledge & Privacy — Caatinga Bounties Submission**  
-> Proves `in_allowlist(identity) AND owns_eligible_nft(identity, collectionId, snapshotLedger)` in a **single BLS12-381 Groth16 proof**, verified on Stellar testnet via Soroban smart contracts built, upgraded, and orchestrated with **Caatinga** (`@caatinga/cli@3.14.0`).  
+> **Sigil** proves `in_allowlist(identity) AND owns_eligible_nft(identity, collectionId, snapshotLedger)` in a **single BLS12-381 Groth16 proof**, verified on Stellar testnet via Soroban smart contracts built, upgraded, and orchestrated with **Caatinga** (`@caatinga/cli@3.14.0`).  
 > Includes **Masquerade** (`apps/web`) strictly as an end-to-end reference use case demonstrating client-side proof generation and on-chain verification without changing any protocol guarantees.
 
 This README is written as a **self-contained technical reference** so engineers, auditors, and AI coding agents can understand the entire protocol, cryptographic invariants, contract interfaces, state layout, generated artifacts, commands, and Caatinga quirks from this file alone.
@@ -288,7 +288,7 @@ cd apps/web && npm install && npm run dev
 
 ### Reference Use Case Frontend (`apps/web`, 100% Backendless)
 
-**Masquerade** is a static-exportable Next.js 15 reference application demonstrating one concrete use case (private venue/event admission) built on top of the ZK Dual Eligibility protocol with zero backend API routes:
+**Masquerade** is a static-exportable Next.js 15 reference application demonstrating one concrete use case (private venue/event admission) built on top of **Sigil** with zero backend API routes:
 
 - **Client-side Groth16 prover:** Web Worker (`src/workers/prover.worker.ts`) running `snarkjs@0.7.5` over `/zk/main.wasm` + `/zk/circuit_final.zkey` and serializing BLS12-381 points via `@caatinga/zk/browser`.
 - **Direct Stellar Testnet integration (`src/lib/stellar/soroban.ts`):** reads live snapshot, context policies, nullifier state, and `EligibilityClaimed` events from Soroban RPC (`@stellar/stellar-sdk@17.4.0`), submitting `verify_and_claim` via an auto-provisioned disposable Friendbot testnet keypair or **Freighter**, alongside read-only RPC simulation.
