@@ -32,21 +32,21 @@ export interface ChamberOption {
 export const MASQUERADE_CHAMBERS: ChamberOption[] = [
   {
     id: "grand-ball",
-    label: "masquerade:grand-ball:v3",
+    label: "masquerade:grand-ball:v4",
     title: "Grand Ballroom",
     subtitle: "Primary Masquerade admission context on Stellar Testnet.",
     expectedEnabled: true,
   },
   {
     id: "velvet-salon",
-    label: "masquerade:velvet-salon:v3",
+    label: "masquerade:velvet-salon:v4",
     title: "Velvet Salon",
     subtitle: "Secondary chamber context for repeating live acceptance demos.",
     expectedEnabled: true,
   },
   {
     id: "midnight-gallery",
-    label: "masquerade:midnight-gallery:v3",
+    label: "masquerade:midnight-gallery:v4",
     title: "Midnight Gallery",
     subtitle: "Late-evening gallery context enabled on EligibilityGate.",
     expectedEnabled: true,
