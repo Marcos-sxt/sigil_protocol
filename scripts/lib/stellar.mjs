@@ -130,3 +130,4 @@ export function parseSorobanJson(raw) {
     return trimmed;
   }
 }
+

@@ -65,3 +65,4 @@ console.log("  [2] nftRoot:       ", publicSignals[2]);
 console.log("  [3] collectionId:  ", publicSignals[3]);
 console.log("  [4] snapshotLedger:", publicSignals[4]);
 console.log("  [5] actionContext: ", publicSignals[5]);
+

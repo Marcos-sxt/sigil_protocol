@@ -62,3 +62,4 @@ Zero-knowledge proofs prove **only** that a private witness satisfies the arithm
    - Cryptographic identity (`identitySecret`) is not a real-world person. Nothing prevents an eligible participant from deliberately sharing their `identitySecret` off-chain with another party.
 7. **Small anonymity set in demo snapshots:**
    - With only 2–4 participants in a demo snapshot, timing correlation and small-set inference narrow practical privacy. Larger trees (increasing `DualEligibility(levels)` from `4` to e.g. `16` or `20`) enlarge the anonymity set without changing on-chain verification cost (Groth16 proof size and verification cost depend only on the 6 public signals, not tree depth).
+

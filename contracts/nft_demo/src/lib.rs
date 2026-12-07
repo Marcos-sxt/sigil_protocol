@@ -191,3 +191,4 @@ mod test {
         assert_eq!(client.try_owner_of(&999), Err(Ok(NftError::TokenNotFound)));
     }
 }
+

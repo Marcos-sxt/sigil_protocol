@@ -80,3 +80,4 @@ npm run zk:invoke
 2. Import it with `npx ctg zk import-ceremony main --ceremony /path/to/ceremony-output`.
 3. Verify it offline with `npx ctg zk verify-ceremony main`.
 4. Re-embed the VK (`npx ctg zk build main --embed-vk`) and upgrade the verifier.
+

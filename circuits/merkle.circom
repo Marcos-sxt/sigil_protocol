@@ -62,3 +62,4 @@ template MerkleTreeRoot(levels) {
 
     root <== hashes[levels];
 }
+

@@ -90,3 +90,4 @@ All three contracts are declared in `caatinga.config.ts` with topological depend
 A bare `verify_proof(vk, proof, pub_signals)` verifier lets a caller supply *any* `vk` and *any* `pub_signals`. Separating cryptographic verification (`verifier` with `--embed-vk`) from policy & replay enforcement (`eligibility_gate`) achieves both:
 - Full compatibility with `ctg zk build --embed-vk`, `ctg upgrade verifier`, and `ctg zk invoke --embed-vk`.
 - Production-grade on-chain authorization where neither the verification key nor the Merkle roots can be spoofed by callers.
+

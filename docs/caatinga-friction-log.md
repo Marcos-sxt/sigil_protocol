@@ -28,3 +28,4 @@ All entries below reflect real behavior directly observed while building, deploy
 - **In-place verifier upgrade (`ctg upgrade verifier`):** After switching from the minimal identity circuit to our original `DualEligibility(4)` circuit with `--embed-vk`, `ctg upgrade verifier` updated the live testnet WASM **while preserving the exact contract ID** and cleanly recorded the upgrade history in `caatinga.artifacts.json`.
 - **Multi-contract dependency graph (`dependsOn` + `${contracts.<name>.contractId}`):** Declaring `eligibility_gate` with `dependsOn: ["verifier", "nft_demo"]` deployed `nft_demo` and wired both `verifier` and `nft_demo` contract IDs into `eligibility_gate`'s constructor automatically without a single manual copy/paste.
 - **Helpful error diagnostics:** `ctg zk build --embed-vk` and `ctg zk invoke` provide clear, actionable hints (e.g., reminding you to re-prove after a dev ceremony regenerates keys).
+

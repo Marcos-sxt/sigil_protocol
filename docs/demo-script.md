@@ -35,3 +35,4 @@ Run `CAATINGA_SOURCE=deployer npm run demo` (and optionally `CAATINGA_SOURCE=dep
 6. **2:35 – 3:00 — Threat Model & Caatinga Friction Log**
    - State honest limitations from [`docs/threat-model.md`](./threat-model.md): snapshot staleness until revoked, trusted snapshot builder for MVP, dev single-party ceremony (testnet only), and tx-sender visibility without a relayer.
    - Mention 1–2 concrete items from [`docs/caatinga-friction-log.md`](./caatinga-friction-log.md) (e.g., `circom` missing `-l node_modules`, BLS12-381 Poseidon library discovery, and `ctg zk invoke --help` still labeling working `--embed-vk` as unsupported).
+

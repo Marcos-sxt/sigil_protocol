@@ -144,3 +144,4 @@ export function buildCircuitInput({
     nftPathIndices: nftPathIndices.map((x) => Number(x)),
   };
 }
+
