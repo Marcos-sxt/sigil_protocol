@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./docs/sigil-logo.png" alt="Sigil Logo" width="168" />
+</p>
+
 # Sigil — ZK Dual Eligibility on Stellar Soroban (Caatinga)
 
 > **Zero-Knowledge & Privacy — Caatinga Bounties Submission**  
